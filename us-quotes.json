@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-11-28T09:40:14Z",
-  "updated_et": "美东 11-28 04:40",
+  "updated_utc": "2026-11-28T17:53:30Z",
+  "updated_et": "美东 11-28 12:53",
   "quotes": [
     {
       "symbol": "NVDA",
@@ -59,8 +59,8 @@
     },
     {
       "symbol": "ARM",
-      "price": 171.55,
-      "chg": 6.22
+      "price": 171.57,
+      "chg": 6.23
     }
   ]
 }

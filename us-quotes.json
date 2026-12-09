@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-09T01:59:02Z",
-  "updated_et": "美东 12-08 20:59",
+  "updated_utc": "2026-12-09T14:29:16Z",
+  "updated_et": "美东 12-09 09:29",
   "quotes": [
     {
       "symbol": "NVDA",
@@ -45,7 +45,7 @@
     {
       "symbol": "META",
       "price": 660.62,
-      "chg": 5.58
+      "chg": 1.54
     },
     {
       "symbol": "GOOGL",
@@ -60,7 +60,7 @@
     {
       "symbol": "ARM",
       "price": 153.43,
-      "chg": -4.93
+      "chg": -0.27
     }
   ]
 }

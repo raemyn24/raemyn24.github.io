@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-10T21:08:49Z",
-  "updated_et": "美东 12-10 16:08",
+  "updated_utc": "2026-12-11T10:59:29Z",
+  "updated_et": "美东 12-11 05:59",
   "quotes": [
     {
       "symbol": "NVDA",
@@ -29,7 +29,7 @@
     },
     {
       "symbol": "TSM",
-      "price": 324.271,
+      "price": 324.26,
       "chg": -5.03
     },
     {

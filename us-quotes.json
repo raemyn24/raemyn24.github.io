@@ -1,66 +1,66 @@
 {
-  "updated_utc": "2026-12-16T04:49:57Z",
-  "updated_et": "美东 12-15 23:49",
+  "updated_utc": "2026-12-16T15:44:03Z",
+  "updated_et": "美东 12-16 10:44",
   "quotes": [
     {
       "symbol": "NVDA",
-      "price": 119.22,
-      "chg": -6.52
+      "price": 119.87,
+      "chg": 0.55
     },
     {
       "symbol": "AAPL",
-      "price": 327.68,
-      "chg": -3.24
+      "price": 324.55,
+      "chg": -0.96
     },
     {
       "symbol": "MSFT",
-      "price": 422.28,
-      "chg": -4.01
+      "price": 419.51,
+      "chg": -0.66
     },
     {
       "symbol": "AVGO",
-      "price": 349.95,
-      "chg": -0.24
+      "price": 358.55,
+      "chg": 2.46
     },
     {
       "symbol": "AMD",
-      "price": 415.79,
-      "chg": -1.07
+      "price": 439.332,
+      "chg": 5.66
     },
     {
       "symbol": "TSM",
-      "price": 317.41,
-      "chg": -4.1
+      "price": 329.18,
+      "chg": 3.71
     },
     {
       "symbol": "MU",
-      "price": 743.26,
-      "chg": -1.78
+      "price": 785.08,
+      "chg": 5.63
     },
     {
       "symbol": "INTC",
-      "price": 51.32,
-      "chg": -6.09
+      "price": 52.115,
+      "chg": 1.55
     },
     {
       "symbol": "META",
-      "price": 657.72,
-      "chg": -4.31
+      "price": 664.43,
+      "chg": 1.02
     },
     {
       "symbol": "GOOGL",
-      "price": 262.57,
-      "chg": -2.34
+      "price": 260.1,
+      "chg": -0.94
     },
     {
       "symbol": "AMZN",
-      "price": 250.87,
-      "chg": -0.6
+      "price": 246.125,
+      "chg": -1.89
     },
     {
       "symbol": "ARM",
-      "price": 156.44,
-      "chg": -0.32
+      "price": 167.53,
+      "chg": 7.09
     }
   ]
 }

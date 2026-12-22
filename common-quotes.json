@@ -1,26 +1,26 @@
 {
-  "updated_utc": "2026-12-22T04:00:58Z",
-  "updated_et": "美东 12-21 23:00",
+  "updated_utc": "2026-12-22T11:54:32Z",
+  "updated_et": "美东 12-22 06:54",
   "quotes": [
     {
       "symbol": "XAU",
-      "price": 3631.2,
-      "chg": -0.13
+      "price": 3602.2,
+      "chg": -0.93
     },
     {
       "symbol": "XAG",
-      "price": 42.015,
-      "chg": 0.21
+      "price": 41.135,
+      "chg": -1.88
     },
     {
       "symbol": "BRENT",
-      "price": 88.14,
-      "chg": -2.73
+      "price": 89.71,
+      "chg": -0.99
     },
     {
       "symbol": "USDCNY",
-      "price": 6.707,
-      "chg": 0.03
+      "price": 6.694,
+      "chg": -0.17
     }
   ]
 }

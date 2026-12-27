@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-27T09:42:28Z",
-  "updated_et": "美东 12-27 04:42",
+  "updated_utc": "2026-12-27T16:45:15Z",
+  "updated_et": "美东 12-27 11:45",
   "quotes": [
     {
       "symbol": "XAU",
@@ -19,8 +19,8 @@
     },
     {
       "symbol": "USDCNY",
-      "price": 6.6808,
-      "chg": -0.36
+      "price": 6.6803,
+      "chg": -0.37
     }
   ]
 }

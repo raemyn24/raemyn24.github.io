@@ -1,31 +1,31 @@
 {
-  "updated_utc": "2026-12-30T19:48:23Z",
-  "updated_et": "美东 12-30 14:48",
+  "updated_utc": "2026-12-31T00:47:34Z",
+  "updated_et": "美东 12-30 19:47",
   "quotes": [
     {
       "symbol": "BTC",
-      "price": 48373.5,
-      "chg": 1.2
+      "price": 50854.6,
+      "chg": 5.64
     },
     {
       "symbol": "ETH",
-      "price": 1558.27,
-      "chg": 2.01
+      "price": 1623.43,
+      "chg": 5.38
     },
     {
       "symbol": "SOL",
-      "price": 58.74,
-      "chg": -0.2
+      "price": 61.13,
+      "chg": 2.76
     },
     {
       "symbol": "XRP",
-      "price": 0.744,
-      "chg": -0.27
+      "price": 0.766,
+      "chg": 2.05
     },
     {
       "symbol": "DOGE",
-      "price": 0.04575,
-      "chg": -0.15
+      "price": 0.04764,
+      "chg": 2.83
     }
   ]
 }
